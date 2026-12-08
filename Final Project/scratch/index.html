@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nothing But Net | A Basketball Fan Page</title>
+    <!-- Stylesheet written from scratch -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- DIV 1: top navigation (includes the link back to the professional pages) -->
+    <div class="topbar" id="top">
+        <a class="brand" href="#top">🏀 Nothing But Net</a>
+        <div>
+            <a href="../index.html">← Back to My Résumé</a>
+            <a href="../app/hoopsle.html">Play Hoopsle</a>
+        </div>
+    </div>
+
+    <!-- DIV 2: hero banner -->
+    <div class="hero">
+        <img src="images/basketball.svg" alt="Drawing of a basketball">
+        <h1>Nothing But Net</h1>
+        <p>Why basketball is the best game ever invented, and how to watch it like an analyst.</p>
+    </div>
+
+    <!-- DIV 3: main content wrapper -->
+    <div class="content">
+
+        <!-- On-page anchors -->
+        <div class="toc">
+            <strong>Jump to a section:</strong>
+            <ul>
+                <li><a href="#why">Why I love basketball</a></li>
+                <li><a href="#rules">Naismith's game, simplified</a></li>
+                <li><a href="#video">Watch: the history of the game</a></li>
+                <li><a href="#data">Explore the data (live Tableau)</a></li>
+                <li><a href="#app">Play my basketball word game</a></li>
+            </ul>
+        </div>
+
+        <div class="card" id="why">
+            <h2>Why I Love Basketball</h2>
+            <div class="two-col">
+                <div class="text">
+                    <p>
+                        I love basketball because of how simple the game is. All you have to do is put the
+                        ball in the net. The satisfaction of breaking somebody's ankles and swishing a three
+                        is something you won't get anywhere else.
+                    </p>
+                    <p>
+                        I love the fast-paced environment and the explosive playmaking. Along with that, the
+                        challenge of defending somebody pushes my competitive spirit through the roof.
+                    </p>
+                </div>
+                <div class="figure">
+                    <img src="images/court.svg" alt="Diagram of a half court showing the paint, free-throw line, and three-point arc">
+                    <p class="caption">The half court: where every possession plays out.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" id="rules">
+            <h2>Naismith's Game, Simplified</h2>
+            <p>
+                Dr. James Naismith invented basketball in 1891 in Springfield, Massachusetts, to keep his
+                students active during the winter. Here is how a modern possession works:
+            </p>
+            <!-- Unordered lists embedded in an ordered list -->
+            <ol class="rules">
+                <li>Bring the ball up the court
+                    <ul>
+                        <li>The offense has 8 seconds to cross half court (NBA)</li>
+                        <li>Dribble with one hand; no carrying or double-dribbling</li>
+                    </ul>
+                </li>
+                <li>Run the offense
+                    <ul>
+                        <li>Pick-and-roll, motion offense, or isolation</li>
+                        <li>Beat the 24-second shot clock</li>
+                        <li>Offensive players can't camp in the paint for more than 3 seconds</li>
+                    </ul>
+                </li>
+                <li>Take the shot
+                    <ul>
+                        <li>2 points inside the arc, 3 points beyond it</li>
+                        <li>Free throws are worth 1 point each</li>
+                    </ul>
+                </li>
+                <li>Get back on defense
+                    <ul>
+                        <li>Man-to-man or zone</li>
+                        <li>Box out and grab the rebound</li>
+                    </ul>
+                </li>
+            </ol>
+            <p class="back-to-top"><a href="#top">↑ Back to top</a></p>
+        </div>
+
+        <div class="card" id="video">
+            <h2>Watch: The History of the Game</h2>
+            <p>A short video on how basketball grew from a peach basket to a global sport.</p>
+            <!-- Embedded YouTube video -->
+            <div class="video-wrap">
+                <iframe src="https://www.youtube.com/embed/IZOkKBFVli8"
+                        title="History of basketball video"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+            <p class="back-to-top"><a href="#top">↑ Back to top</a></p>
+        </div>
+
+        <div class="card" id="data">
+            <h2>Explore the Data</h2>
+            <p>
+                This live, interactive Tableau dashboard analyzes the 2021–22 NBA season. Hover over and
+                click the charts to filter by team and player.
+                <span class="caption">(Viz by Teri Campbell on Tableau Public.)</span>
+            </p>
+            <!-- Live embedded Tableau Public viz -->
+            <div class="tableau-wrap">
+                <iframe src="https://public.tableau.com/views/NBAProject_16725346382720/NBAAnalysis2021-22?:embed=y&amp;:showVizHome=no&amp;:display_count=n&amp;:toolbar=bottom"
+                        title="NBA 2021-22 season analysis (Tableau Public)"
+                        loading="lazy"></iframe>
+            </div>
+            <p class="back-to-top"><a href="#top">↑ Back to top</a></p>
+        </div>
+
+        <div class="card" id="app">
+            <h2>Play Hoopsle 🏀</h2>
+            <p>
+                I worked with AI to build <strong>Hoopsle</strong>, a Wordle-style game where every answer is a
+                basketball word. You get six guesses, a coach's hint if you're stuck, and stats that track
+                your streak.
+            </p>
+            <a class="button" href="../app/hoopsle.html">Play Hoopsle →</a>
+        </div>
+    </div>
+
+    <!-- DIV 4: footer -->
+    <div class="footer">
+        Built from scratch by Finn Billings · <a href="../index.html">View my résumé</a> · <a href="#top">Back to top</a>
+    </div>
+
+</body>
+</html>

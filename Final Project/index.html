@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finn Billings | Résumé</title>
+
+    <!-- Bootstrap 5 + Bootstrap Icons + Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@500;700&family=Muli:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --brand: #1f4e79;
+            --brand-light: #e8f0f8;
+        }
+        body {
+            font-family: "Muli", system-ui, sans-serif;
+            color: #6c757d;
+            padding-top: 56px;
+        }
+        h1, h2, h3, h4, h5 {
+            font-family: "Saira Extra Condensed", sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #343a40;
+        }
+        h1 { font-size: 5rem; line-height: 1; }
+        h2 { font-size: 3.25rem; }
+        .text-brand { color: var(--brand) !important; }
+
+        /* Sidebar navigation */
+        #sideNav { background-color: var(--brand); }
+        #sideNav .navbar-nav .nav-link {
+            font-weight: 800;
+            letter-spacing: 0.05rem;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        #sideNav .navbar-nav .nav-link.active,
+        #sideNav .navbar-nav .nav-link:hover { color: #fff; }
+        .avatar {
+            width: 10rem; height: 10rem;
+            border-radius: 50%;
+            border: 0.5rem solid rgba(255, 255, 255, 0.2);
+            background: #fff;
+            color: var(--brand);
+            font-family: "Saira Extra Condensed", sans-serif;
+            font-size: 4rem; font-weight: 700;
+            display: flex; align-items: center; justify-content: center;
+        }
+
+        @media (min-width: 992px) {
+            body { padding-top: 0; padding-left: 17rem; }
+            #sideNav {
+                text-align: center;
+                display: flex; flex-direction: column;
+                position: fixed; top: 0; left: 0;
+                width: 17rem; height: 100vh;
+            }
+            #sideNav .navbar-brand { display: flex; margin: auto auto 0; padding: 0.5rem; }
+            #sideNav .navbar-collapse {
+                display: flex; align-items: flex-start; flex-grow: 0;
+                width: 100%; margin-bottom: auto;
+            }
+            #sideNav .navbar-collapse .navbar-nav { flex-direction: column; width: 100%; }
+            #sideNav .navbar-collapse .navbar-nav .nav-item { display: block; }
+        }
+
+        section.resume-section {
+            display: flex; align-items: center;
+            padding: 5rem 1rem;
+            max-width: 75rem;
+            min-height: 100vh;
+        }
+        @media (min-width: 768px) { section.resume-section { padding: 5rem 3rem; } }
+
+        hr.section-divider { margin: 0; border-top: 1px solid #dee2e6; opacity: 1; }
+
+        .lead { font-size: 1.15rem; }
+        .subheading {
+            font-family: "Saira Extra Condensed", sans-serif;
+            font-weight: 500; font-size: 1.5rem;
+            text-transform: uppercase;
+        }
+        .date-badge {
+            color: var(--brand);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .social-icons a {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 3.5rem; height: 3.5rem;
+            margin-right: 1rem;
+            border-radius: 100%;
+            font-size: 1.5rem;
+            background-color: #495057;
+            color: #fff;
+            text-decoration: none;
+            transition: background-color 0.2s;
+        }
+        .social-icons a:hover { background-color: var(--brand); }
+
+        .skill-pill {
+            display: inline-block;
+            background: var(--brand-light);
+            color: var(--brand);
+            font-weight: 600;
+            border-radius: 2rem;
+            padding: 0.35rem 0.9rem;
+            margin: 0 0.4rem 0.5rem 0;
+        }
+        .fa-ul-like li { margin-bottom: 0.5rem; }
+        .fa-ul-like i { color: #f0a500; margin-right: 0.5rem; }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#sideNav">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand" href="#about">
+            <span class="d-block d-lg-none">Finn Billings</span>
+            <span class="d-none d-lg-block"><span class="avatar mx-auto mb-2">FB</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#awards">Awards</a></li>
+                <li class="nav-item"><a class="nav-link" href="scratch/index.html">🏀 Basketball</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0">
+
+        <!-- About -->
+        <section class="resume-section" id="about">
+            <div class="resume-section-content">
+                <h1 class="mb-0">Finn <span class="text-brand">Billings</span></h1>
+                <div class="subheading mb-5">
+                    Finance Student · Brigham Young University · Provo, UT
+                </div>
+                <p class="lead mb-0">
+                    Finance student at BYU with a background in customer service, teaching, and community
+                    service. I enjoy working with numbers, explaining ideas clearly, and being someone a
+                    team can count on.
+                </p>
+            </div>
+        </section>
+        <hr class="section-divider">
+
+        <!-- Experience -->
+        <section class="resume-section" id="experience">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Experience</h2>
+
+                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                    <div class="flex-grow-1 pe-md-4">
+                        <h3 class="mb-0">Volunteer</h3>
+                        <div class="subheading mb-3">Provo Food Bank · Provo, UT</div>
+                        <ul>
+                            <li>Sorted, inspected, and shelved donated food for distribution to local families</li>
+                            <li>Assembled food boxes and helped run weekly distribution days</li>
+                            <li>Assisted clients during pickup and helped keep the warehouse organized</li>
+                        </ul>
+                    </div>
+                    <div class="flex-shrink-0"><span class="date-badge">August 2026 – October 2026</span></div>
+                </div>
+
+                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                    <div class="flex-grow-1 pe-md-4">
+                        <h3 class="mb-0">Piano Teacher</h3>
+                        <div class="subheading mb-3">Self-Employed · Ashburn, VA</div>
+                        <ul>
+                            <li>Taught weekly private piano lessons to students of different ages and skill levels</li>
+                            <li>Planned individual lessons and practice goals based on each student's progress</li>
+                            <li>Prepared students for recitals and kept parents updated on their progress</li>
+                            <li>Handled scheduling, billing, and communication with families</li>
+                        </ul>
+                    </div>
+                    <div class="flex-shrink-0"><span class="date-badge">May 2024 – May 2026</span></div>
+                </div>
+
+                <div class="d-flex flex-column flex-md-row justify-content-between">
+                    <div class="flex-grow-1 pe-md-4">
+                        <h3 class="mb-0">Team Member</h3>
+                        <div class="subheading mb-3">Chick-fil-A (Ryan Road) · Ashburn, VA</div>
+                        <ul>
+                            <li>Took orders at the front counter and in the drive-thru during peak lunch and dinner rushes</li>
+                            <li>Delivered fast, friendly service in line with Chick-fil-A's hospitality standards</li>
+                            <li>Helped train new team members on the register and drive-thru procedures</li>
+                        </ul>
+                    </div>
+                    <div class="flex-shrink-0"><span class="date-badge">March 2023 – March 2024</span></div>
+                </div>
+            </div>
+        </section>
+        <hr class="section-divider">
+
+        <!-- Education -->
+        <section class="resume-section" id="education">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Education</h2>
+
+                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                    <div class="flex-grow-1 pe-md-4">
+                        <h3 class="mb-0">Brigham Young University</h3>
+                        <div class="subheading mb-3">Bachelor of Science · Finance</div>
+                        <p class="mb-0">GPA: 4.0</p>
+                    </div>
+                    <div class="flex-shrink-0"><span class="date-badge">Expected April 2032</span></div>
+                </div>
+
+                <div class="d-flex flex-column flex-md-row justify-content-between">
+                    <div class="flex-grow-1 pe-md-4">
+                        <h3 class="mb-0">Stone Bridge High School</h3>
+                        <div class="subheading mb-3">Advanced Studies Diploma · Ashburn, VA</div>
+                    </div>
+                    <div class="flex-shrink-0"><span class="date-badge">Graduated 2026</span></div>
+                </div>
+            </div>
+        </section>
+        <hr class="section-divider">
+
+        <!-- Skills -->
+        <section class="resume-section" id="skills">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Skills</h2>
+                <div class="subheading mb-3">Technical</div>
+                <div class="mb-4">
+                    <span class="skill-pill"><i class="bi bi-file-earmark-spreadsheet"></i> Microsoft Excel</span>
+                    <span class="skill-pill"><i class="bi bi-bar-chart-line"></i> Tableau</span>
+                    <span class="skill-pill"><i class="bi bi-filetype-html"></i> HTML &amp; CSS</span>
+                    <span class="skill-pill"><i class="bi bi-bootstrap"></i> Bootstrap</span>
+                    <span class="skill-pill"><i class="bi bi-robot"></i> AI-assisted development</span>
+                </div>
+                <div class="subheading mb-3">Professional</div>
+                <ul class="list-unstyled fa-ul-like mb-4">
+                    <li><i class="bi bi-check2-circle"></i>Customer service in fast-paced environments</li>
+                    <li><i class="bi bi-check2-circle"></i>Teaching and explaining ideas clearly</li>
+                    <li><i class="bi bi-check2-circle"></i>Scheduling, billing, and running a small business</li>
+                    <li><i class="bi bi-check2-circle"></i>Teamwork and reliability</li>
+                </ul>
+                <div class="subheading mb-3">Other</div>
+                <p>Piano (advanced) · English (native)</p>
+            </div>
+        </section>
+        <hr class="section-divider">
+
+        <!-- Awards -->
+        <section class="resume-section" id="awards">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Awards &amp; Honors</h2>
+                <ul class="list-unstyled fa-ul-like">
+                    <li><i class="bi bi-trophy-fill"></i>Advanced Studies Diploma, Stone Bridge High School, 2026</li>
+                    <li><i class="bi bi-trophy-fill"></i>Honor Roll, Stone Bridge High School, 2022–2026</li>
+                    <li><i class="bi bi-trophy-fill"></i>National Honor Society Member, 2024–2026</li>
+                    <li><i class="bi bi-trophy-fill"></i>Superior Rating, Piano Festival, 2025</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Collapse the mobile menu after clicking a link
+        document.querySelectorAll('#sideNav .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const menu = document.getElementById('navbarResponsive');
+                if (menu.classList.contains('show')) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+            });
+        });
+    </script>
+</body>
+</html>

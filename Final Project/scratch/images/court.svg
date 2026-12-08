@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 470" width="500" height="470">
+  <title>Half-court diagram</title>
+  <rect x="0" y="0" width="500" height="470" fill="#e9c58f"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4">
+    <!-- boundary -->
+    <rect x="10" y="10" width="480" height="450"/>
+    <!-- paint -->
+    <rect x="170" y="10" width="160" height="190" fill="#c4570f" fill-opacity="0.55"/>
+    <!-- free-throw circle -->
+    <circle cx="250" cy="200" r="60"/>
+    <!-- three-point line -->
+    <path d="M40 10 L40 140 A237.5 237.5 0 0 0 460 140 L460 10"/>
+    <!-- restricted area -->
+    <path d="M210 52 A40 40 0 0 0 290 52"/>
+    <!-- center circle -->
+    <path d="M190 460 A60 60 0 0 1 310 460"/>
+  </g>
+  <!-- backboard and rim -->
+  <line x1="220" y1="40" x2="280" y2="40" stroke="#1b1b1b" stroke-width="5"/>
+  <circle cx="250" cy="52" r="9" fill="none" stroke="#e8742a" stroke-width="4"/>
+  <g font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b1b1b" text-anchor="middle">
+    <text x="250" y="130">THE PAINT</text>
+    <text x="250" y="310">THREE-POINT ARC</text>
+    <text x="250" y="230">FREE-THROW LINE</text>
+  </g>
+</svg>
